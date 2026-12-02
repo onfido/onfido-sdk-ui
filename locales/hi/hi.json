@@ -121,7 +121,7 @@
         "CXR": "क्रिसमस द्वीप",
         "CYM": "केमैन द्वीपसमूह",
         "CYP": "साइप्रस",
-        "CZE": "चेक गणराज्य",
+        "CZE": "चेकिया",
         "DEU": "जर्मनी",
         "DJI": "जिबूती",
         "DMA": "डोमिनिका",
@@ -179,7 +179,7 @@
         "KHM": "कंबोडिया",
         "KIR": "किरिबाती",
         "KNA": "सेंट किट्स और नेविस",
-        "KOR": "कोरिया (गणराज्य)",
+        "KOR": "दक्षिण कोरिया",
         "KWT": "कुवैत",
         "LAO": "लाओ पीपुल्स डेमोक्रेटिक रिपब्लिक",
         "LBN": "लेबनान",
@@ -232,13 +232,13 @@
         "PNG": "पापुआ न्यू गिनी",
         "POL": "पोलैंड",
         "PRI": "प्यूर्टो रिको",
-        "PRK": "कोरिया (गणतांत्रिक जनवादी गणराज्य)",
+        "PRK": "कोरिया प्रजातात्रिक जनवादी गणतंत्र)",
         "PRT": "पुर्तगाल",
         "PRY": "पैराग्वे",
-        "PSE": "फिलिस्तीन, राज्य",
+        "PSE": "फ़िलिस्तीन",
         "PYF": "फ्रेंच पोलिनेशिया",
         "QAT": "कतर",
-        "RKS": "कोसोवो, गणराज्य",
+        "RKS": "कोसोवो",
         "ROU": "रोमानिया",
         "RUS": "रूसी संघ",
         "RWA": "रवांडा",
@@ -259,10 +259,10 @@
         "SVK": "स्लोवाकिया",
         "SVN": "स्लोवेनिया",
         "SWE": "स्वीडन",
-        "SWZ": "एस्वातिनी",
+        "SWZ": "इस्वातिनी",
         "SXM": "सिंट मार्टेन (डच भाग)",
         "SYC": "सेशेल्स",
-        "SYR": "सीरियाई अरब गणराज्य",
+        "SYR": "सीरिया",
         "TCA": "तुर्क्स और कैकोस द्वीपसमूह",
         "TCD": "चाड",
         "TGO": "टोगो",
@@ -275,7 +275,7 @@
         "TUN": "ट्यूनीशिया",
         "TUR": "तुर्किये (Turkey)",
         "TUV": "तुवालु",
-        "TWN": "ताइवान, चीन का प्रांत",
+        "TWN": "ताइवान",
         "TZA": "तंजानिया, संयुक्त गणराज्य",
         "UGA": "युगांडा",
         "UKR": "यूक्रेन",
@@ -895,6 +895,7 @@
       "scan_qr_code": "QR कोड स्कैन करें",
       "send_link_via_sms": "SMS के ज़रिए लिंक भेजें",
       "send_sms": "SMS भेजें",
+      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
       "try_again": "फिर से प्रयास करें"
     },
     "verification": {
@@ -1788,6 +1789,11 @@
         "too_fast_button_primary": "फिर से कोशिश करें",
         "too_fast_title": "आपने बहुत तेज़ी से अपना सिर घुमाया"
       },
+      "camera_not_responding": {
+        "body": "रीस्टार्ट करने से पहले कैमरे का उपयोग करने वाले अन्य ऐप्स बंद करें",
+        "button_primary": "कैप्चर फिर से शुरू करें",
+        "title": "कैमरा प्रतिक्रिया नहीं दे रहा है"
+      },
       "frame_accessibility": "सेल्फ़ी कैमरा से व्यू",
       "head_movement_complete_randomness_accessibility": "मोड़ पूर्ण",
       "instructions": {
@@ -2195,6 +2201,7 @@
           "scan_qr_code": "crossdevice.redesigned_link_screen.scan_qr_code",
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
+          "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2979,6 +2986,13 @@
         "helper_final_attempt": "nfc.pin_entry.optional_helper_final_attempt"
       },
       "face_biometrics": {
+        "alert": {
+          "camera_not_responding": {
+            "body": "faceMotion.face_capture.camera_not_responding.body",
+            "button": "faceMotion.face_capture.camera_not_responding.button_primary",
+            "title": "faceMotion.face_capture.camera_not_responding.title"
+          }
+        },
         "capture": {
           "feedback": {
             "blur_high": "faceMotion.image_quality.feedback_blurry",
@@ -3955,7 +3969,11 @@
           "issue_date": "proofOfAddress.upload.instructions.issue_date",
           "issue_date_address_card": "proofOfAddress.upload.instructions.address_card_issue_date",
           "label": "proofOfAddress.upload.instructions.label",
-          "logo": "proofOfAddress.upload.instructions.logo"
+          "label_v5c_back": "proofOfAddress.upload.instructions.label_v5c_back",
+          "logo": "proofOfAddress.upload.instructions.logo",
+          "make_and_model_v5c": "proofOfAddress.upload.instructions.make_and_model",
+          "registration_number_v5c": "proofOfAddress.upload.instructions.registration_number",
+          "vin_v5c": "proofOfAddress.upload.instructions.vin"
         },
         "subtitle_address_card": "proofOfAddress.upload.subtitle_address_card",
         "subtitle_dynamic_empty_grace_period": "proofOfAddress.upload.subtitle_empty_grace_period",
@@ -3976,13 +3994,15 @@
         "title_mortgage_statement": "proofOfAddress.upload.title_mortgage_statement_back",
         "title_pension_property_statement_letter": "proofOfAddress.upload.title_pension_property_statement_letter_back",
         "title_tax_letter": "proofOfAddress.upload.title_council_tax_front",
-        "title_v5c": "proofOfAddress.guide.title_v5c"
+        "title_v5c": "proofOfAddress.guide.title_v5c",
+        "title_v5c_back": "proofOfAddress.upload.title_v5c_back"
       },
       "poa_welcome_text": "welcome.list_item.poa",
       "present_digital_identity_wallet": {
         "button": {
           "digital_wallet": "presentDigitalIdentityWallet.button.digital_wallet",
-          "document_capture": "presentDigitalIdentityWallet.button.document_capture"
+          "document_capture": "presentDigitalIdentityWallet.button.document_capture",
+          "open_wallet": "presentDigitalIdentityWallet.button.open_wallet"
         },
         "digital_wallet": {
           "subtitle": "presentDigitalIdentityWallet.digital_wallet.subtitle",
@@ -4018,7 +4038,20 @@
         },
         "issuing_country": {
           "label": "presentDigitalIdentityWallet.issuing_country.label",
-          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder"
+          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder",
+          "subtitle": "presentDigitalIdentityWallet.issuing_country.subtitle",
+          "title": "presentDigitalIdentityWallet.issuing_country.title"
+        },
+        "verify_wallet": {
+          "privacy_banner": "presentDigitalIdentityWallet.verify_wallet.privacy_banner",
+          "requested_date_of_birth": "presentDigitalIdentityWallet.verify_wallet.requested_date_of_birth",
+          "requested_first_name": "presentDigitalIdentityWallet.verify_wallet.requested_first_name",
+          "requested_last_name": "presentDigitalIdentityWallet.verify_wallet.requested_last_name",
+          "title": "presentDigitalIdentityWallet.verify_wallet.title"
+        },
+        "wallet_selection": {
+          "generic_wallet": "presentDigitalIdentityWallet.wallet_selection.generic_wallet",
+          "label": "presentDigitalIdentityWallet.wallet_selection.label"
         }
       },
       "profile_data": {
@@ -4722,6 +4755,11 @@
         "too_fast_button_primary": "फिर से कोशिश करें",
         "too_fast_title": "आपने बहुत तेज़ी से अपना सिर घुमाया"
       },
+      "camera_not_responding": {
+        "body": "रीस्टार्ट करने से पहले कैमरे का उपयोग करने वाले अन्य ऐप्स बंद करें",
+        "button_primary": "कैप्चर फिर से शुरू करें",
+        "title": "कैमरा प्रतिक्रिया नहीं दे रहा है"
+      },
       "frame_accessibility": "सेल्फ़ी कैमरा से व्यू",
       "head_movement_complete_randomness_accessibility": "मोड़ पूर्ण",
       "instructions": {
@@ -4979,7 +5017,8 @@
   "presentDigitalIdentityWallet": {
     "button": {
       "digital_wallet": "डिजिटल वॉलेट खोलें",
-      "document_capture": "मेरे पास eID नहीं है"
+      "document_capture": "मेरे पास eID नहीं है",
+      "open_wallet": "Open %s"
     },
     "digital_wallet": {
       "subtitle": "जारी रखने के लिए अपने पहचान वॉलेट ऐप में सत्यापन पूरा करें",
@@ -5015,7 +5054,20 @@
     },
     "issuing_country": {
       "label": "जारी करने वाला देश",
-      "placeholder": "जारी करने वाला देश चुनें"
+      "placeholder": "जारी करने वाला देश चुनें",
+      "subtitle": "हम किन विधियों को स्वीकार करते हैं, इसे देखने के लिए जारी करने वाले देश का चयन करें",
+      "title": "अपनी पहचान वेरिफ़ाई करें"
+    },
+    "verify_wallet": {
+      "privacy_banner": "Only the information requested for this verification is shared. The rest of your digital identity wallet data stays private.",
+      "requested_date_of_birth": "Date of birth",
+      "requested_first_name": "First name",
+      "requested_last_name": "Last name",
+      "title": "Verify with %s"
+    },
+    "wallet_selection": {
+      "generic_wallet": "your digital wallet",
+      "label": "Select a wallet"
     }
   },
   "profileData": {
@@ -5459,7 +5511,11 @@
         "full_name": "पूरा नाम",
         "issue_date": "जारी होने के तारीख या सारांश अवधि",
         "label": "पूरा डॉक्यूमेंट कैप्चर करें और पक्का करें कि उस पर नीचे दी गई जानकारी साफ़-साफ़ दिखाई देती है:",
-        "logo": "लोगो"
+        "label_v5c_back": "यह आपके V5C का वह पेज है जिस पर यह जानकारी दी गई है:",
+        "logo": "लोगो",
+        "make_and_model": "निर्माता और मॉडल",
+        "registration_number": "पंजीकरण संख्या",
+        "vin": "वाहन पहचान संख्या (VIN)"
       },
       "link": "फोटो अपलोड करें",
       "primary_btn": "फ़ोन पर आगे बढ़े",
@@ -5500,6 +5556,7 @@
       "title_pension_property_statement_letter_front": "बयान या पत्र सबमिट करें",
       "title_utility_bill_back": "बिल सबमिट करें",
       "title_utility_bill_front": "बिल सबमिट करें",
+      "title_v5c_back": "अब वाहन विवरण वाला पेज सबमिट करें",
       "title_v5c_front": "वाहन लॉग बुक (V5C) जमा करें",
       "upload_photo": "फ़ाइल अपलोड करें"
     }

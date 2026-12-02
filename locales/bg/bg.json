@@ -121,7 +121,7 @@
         "CXR": "Остров Рождество",
         "CYM": "Кайманови острови",
         "CYP": "Кипър",
-        "CZE": "Чешка република",
+        "CZE": "Чехия",
         "DEU": "Германия",
         "DJI": "Джибути",
         "DMA": "Доминика",
@@ -179,7 +179,7 @@
         "KHM": "Камбоджа",
         "KIR": "Кирибати",
         "KNA": "Сейнт Китс и Невис",
-        "KOR": "Корея (Република)",
+        "KOR": "Южна Корея",
         "KWT": "Кувейт",
         "LAO": "Лаоска народнодемократична република",
         "LBN": "Ливан",
@@ -232,13 +232,13 @@
         "PNG": "Папуа Нова Гвинея",
         "POL": "Полша",
         "PRI": "Пуерто Рико",
-        "PRK": "Корея (Корейска народнодемократична република)",
+        "PRK": "Корея",
         "PRT": "Португалия",
         "PRY": "Парагвай",
-        "PSE": "Палестина, Държава на",
+        "PSE": "Палестина",
         "PYF": "Френска Полинезия",
         "QAT": "Катар",
-        "RKS": "Косово, Република",
+        "RKS": "Косово",
         "ROU": "Румъния",
         "RUS": "Руска федерация",
         "RWA": "Руанда",
@@ -262,7 +262,7 @@
         "SWZ": "Есватини",
         "SXM": "Синт Мартен (нидерландска част)",
         "SYC": "Сейшели",
-        "SYR": "Сирийска арабска република",
+        "SYR": "Сирия",
         "TCA": "Острови Търкс и Кайкос",
         "TCD": "Чад",
         "TGO": "Того",
@@ -275,7 +275,7 @@
         "TUN": "Тунис",
         "TUR": "Турция",
         "TUV": "Тувалу",
-        "TWN": "Тайван, провинция на Китай",
+        "TWN": "Тайван",
         "TZA": "Танзания, Обединена република",
         "UGA": "Уганда",
         "UKR": "Украйна",
@@ -895,6 +895,7 @@
       "scan_qr_code": "Сканиране на QR код",
       "send_link_via_sms": "Изпращане на връзка чрез SMS",
       "send_sms": "Изпращане на SMS",
+      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
       "try_again": "Опитайте отново"
     },
     "verification": {
@@ -1788,6 +1789,11 @@
         "too_fast_button_primary": "Опитайте отново",
         "too_fast_title": "Обърнахте главата си твърде бързо"
       },
+      "camera_not_responding": {
+        "body": "Затворете други приложения, които може да използват камерата, преди да рестартирате",
+        "button_primary": "Рестартиране на заснемането",
+        "title": "Камерата не отговаря"
+      },
       "frame_accessibility": "Изглед от селфи камерата",
       "head_movement_complete_randomness_accessibility": "Завъртането завършено",
       "instructions": {
@@ -2195,6 +2201,7 @@
           "scan_qr_code": "crossdevice.redesigned_link_screen.scan_qr_code",
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
+          "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2979,6 +2986,13 @@
         "helper_final_attempt": "nfc.pin_entry.optional_helper_final_attempt"
       },
       "face_biometrics": {
+        "alert": {
+          "camera_not_responding": {
+            "body": "faceMotion.face_capture.camera_not_responding.body",
+            "button": "faceMotion.face_capture.camera_not_responding.button_primary",
+            "title": "faceMotion.face_capture.camera_not_responding.title"
+          }
+        },
         "capture": {
           "feedback": {
             "blur_high": "faceMotion.image_quality.feedback_blurry",
@@ -3955,7 +3969,11 @@
           "issue_date": "proofOfAddress.upload.instructions.issue_date",
           "issue_date_address_card": "proofOfAddress.upload.instructions.address_card_issue_date",
           "label": "proofOfAddress.upload.instructions.label",
-          "logo": "proofOfAddress.upload.instructions.logo"
+          "label_v5c_back": "proofOfAddress.upload.instructions.label_v5c_back",
+          "logo": "proofOfAddress.upload.instructions.logo",
+          "make_and_model_v5c": "proofOfAddress.upload.instructions.make_and_model",
+          "registration_number_v5c": "proofOfAddress.upload.instructions.registration_number",
+          "vin_v5c": "proofOfAddress.upload.instructions.vin"
         },
         "subtitle_address_card": "proofOfAddress.upload.subtitle_address_card",
         "subtitle_dynamic_empty_grace_period": "proofOfAddress.upload.subtitle_empty_grace_period",
@@ -3976,13 +3994,15 @@
         "title_mortgage_statement": "proofOfAddress.upload.title_mortgage_statement_back",
         "title_pension_property_statement_letter": "proofOfAddress.upload.title_pension_property_statement_letter_back",
         "title_tax_letter": "proofOfAddress.upload.title_council_tax_front",
-        "title_v5c": "proofOfAddress.guide.title_v5c"
+        "title_v5c": "proofOfAddress.guide.title_v5c",
+        "title_v5c_back": "proofOfAddress.upload.title_v5c_back"
       },
       "poa_welcome_text": "welcome.list_item.poa",
       "present_digital_identity_wallet": {
         "button": {
           "digital_wallet": "presentDigitalIdentityWallet.button.digital_wallet",
-          "document_capture": "presentDigitalIdentityWallet.button.document_capture"
+          "document_capture": "presentDigitalIdentityWallet.button.document_capture",
+          "open_wallet": "presentDigitalIdentityWallet.button.open_wallet"
         },
         "digital_wallet": {
           "subtitle": "presentDigitalIdentityWallet.digital_wallet.subtitle",
@@ -4018,7 +4038,20 @@
         },
         "issuing_country": {
           "label": "presentDigitalIdentityWallet.issuing_country.label",
-          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder"
+          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder",
+          "subtitle": "presentDigitalIdentityWallet.issuing_country.subtitle",
+          "title": "presentDigitalIdentityWallet.issuing_country.title"
+        },
+        "verify_wallet": {
+          "privacy_banner": "presentDigitalIdentityWallet.verify_wallet.privacy_banner",
+          "requested_date_of_birth": "presentDigitalIdentityWallet.verify_wallet.requested_date_of_birth",
+          "requested_first_name": "presentDigitalIdentityWallet.verify_wallet.requested_first_name",
+          "requested_last_name": "presentDigitalIdentityWallet.verify_wallet.requested_last_name",
+          "title": "presentDigitalIdentityWallet.verify_wallet.title"
+        },
+        "wallet_selection": {
+          "generic_wallet": "presentDigitalIdentityWallet.wallet_selection.generic_wallet",
+          "label": "presentDigitalIdentityWallet.wallet_selection.label"
         }
       },
       "profile_data": {
@@ -4722,6 +4755,11 @@
         "too_fast_button_primary": "Опитайте отново",
         "too_fast_title": "Обърнахте главата си твърде бързо"
       },
+      "camera_not_responding": {
+        "body": "Затворете други приложения, които може да използват камерата, преди да рестартирате",
+        "button_primary": "Рестартиране на заснемането",
+        "title": "Камерата не отговаря"
+      },
       "frame_accessibility": "Изглед от селфи камерата",
       "head_movement_complete_randomness_accessibility": "Завъртането завършено",
       "instructions": {
@@ -4979,7 +5017,8 @@
   "presentDigitalIdentityWallet": {
     "button": {
       "digital_wallet": "Отворете цифровия портфейл",
-      "document_capture": "Нямам електронна идентификация"
+      "document_capture": "Нямам електронна идентификация",
+      "open_wallet": "Open %s"
     },
     "digital_wallet": {
       "subtitle": "За да продължите, завършете потвърждаването в приложението за портфейл за самоличност",
@@ -5015,7 +5054,20 @@
     },
     "issuing_country": {
       "label": "Издаващата държава",
-      "placeholder": "Изберете издаваща държава"
+      "placeholder": "Изберете издаваща държава",
+      "subtitle": "Изберете издаваща държава, за да видите кои методи приемаме",
+      "title": "Потвърдете самоличността си"
+    },
+    "verify_wallet": {
+      "privacy_banner": "Only the information requested for this verification is shared. The rest of your digital identity wallet data stays private.",
+      "requested_date_of_birth": "Date of birth",
+      "requested_first_name": "First name",
+      "requested_last_name": "Last name",
+      "title": "Verify with %s"
+    },
+    "wallet_selection": {
+      "generic_wallet": "your digital wallet",
+      "label": "Select a wallet"
     }
   },
   "profileData": {
@@ -5459,7 +5511,11 @@
         "full_name": "Пълно име",
         "issue_date": "Дата на издаване или период на валидност",
         "label": "Заснемете целия документ и се уверете, че той ясно показва:",
-        "logo": "Лого"
+        "label_v5c_back": "Това е страницата от вашия V5C, на която са посочени:",
+        "logo": "Лого",
+        "make_and_model": "Марка и модел",
+        "registration_number": "Регистрационен номер",
+        "vin": "Идентификационен номер на превозното средство (VIN)"
       },
       "link": "Качи снимка",
       "primary_btn": "Продължаване на телефона",
@@ -5500,6 +5556,7 @@
       "title_pension_property_statement_letter_front": "Изпратете изявление или писмо",
       "title_utility_bill_back": "Подаване на сметка за комунални услуги",
       "title_utility_bill_front": "Подаване на сметка за комунални услуги",
+      "title_v5c_back": "Сега изпратете страницата с данни за превозното средство",
       "title_v5c_front": "Изпратете регистрационен талон на превозното средство (V5C)",
       "upload_photo": "Качване на файл"
     }

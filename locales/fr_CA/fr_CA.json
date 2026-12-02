@@ -121,7 +121,7 @@
         "CXR": "Île Christmas",
         "CYM": "Îles Caïmans",
         "CYP": "Chypre",
-        "CZE": "République tchèque",
+        "CZE": "Tchéquie",
         "DEU": "Allemagne",
         "DJI": "Djibouti",
         "DMA": "Dominique",
@@ -179,7 +179,7 @@
         "KHM": "Cambodge",
         "KIR": "Kiribati",
         "KNA": "Saint-Christophe-et-Niévès",
-        "KOR": "Corée (République de)",
+        "KOR": "Corée du Sud",
         "KWT": "Koweït",
         "LAO": "République démocratique populaire lao",
         "LBN": "Liban",
@@ -232,13 +232,13 @@
         "PNG": "Papouasie-Nouvelle-Guinée",
         "POL": "Pologne",
         "PRI": "Porto Rico",
-        "PRK": "Corée (République populaire démocratique)",
+        "PRK": "République populaire démocratique de Corée)",
         "PRT": "Portugal",
         "PRY": "Paraguay",
-        "PSE": "Palestine, État de",
+        "PSE": "Palestine",
         "PYF": "Polynésie française",
         "QAT": "Qatar",
-        "RKS": "Kosovo, République du",
+        "RKS": "Kosovo",
         "ROU": "Roumanie",
         "RUS": "Fédération de Russie",
         "RWA": "Rwanda",
@@ -262,7 +262,7 @@
         "SWZ": "Eswatini",
         "SXM": "Saint-Martin (partie néerlandaise)",
         "SYC": "Seychelles",
-        "SYR": "République arabe syrienne",
+        "SYR": "Syrie",
         "TCA": "Îles Turques-et-Caïques",
         "TCD": "Tchad",
         "TGO": "Togo",
@@ -275,7 +275,7 @@
         "TUN": "Tunisie",
         "TUR": "Turquie",
         "TUV": "Tuvalu",
-        "TWN": "Taïwan, province de Chine",
+        "TWN": "Taïwan",
         "TZA": "Tanzanie, République-Unie de",
         "UGA": "Ouganda",
         "UKR": "Ukraine",
@@ -895,6 +895,7 @@
       "scan_qr_code": "Balayer le code QR",
       "send_link_via_sms": "Envoyer le lien par SMS",
       "send_sms": "Envoyer un SMS",
+      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
       "try_again": "Réessayer"
     },
     "verification": {
@@ -1788,6 +1789,11 @@
         "too_fast_button_primary": "Réessayer",
         "too_fast_title": "Vous avez tourné la tête trop vite"
       },
+      "camera_not_responding": {
+        "body": "Fermez les autres applications susceptibles d'utiliser l'appareil photo avant de redémarrer",
+        "button_primary": "Redémarrer la capture",
+        "title": "L'appareil photo ne répond pas"
+      },
       "frame_accessibility": "Vue de la caméra selfie",
       "head_movement_complete_randomness_accessibility": "Rotation terminée",
       "instructions": {
@@ -2195,6 +2201,7 @@
           "scan_qr_code": "crossdevice.redesigned_link_screen.scan_qr_code",
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
+          "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2979,6 +2986,13 @@
         "helper_final_attempt": "nfc.pin_entry.optional_helper_final_attempt"
       },
       "face_biometrics": {
+        "alert": {
+          "camera_not_responding": {
+            "body": "faceMotion.face_capture.camera_not_responding.body",
+            "button": "faceMotion.face_capture.camera_not_responding.button_primary",
+            "title": "faceMotion.face_capture.camera_not_responding.title"
+          }
+        },
         "capture": {
           "feedback": {
             "blur_high": "faceMotion.image_quality.feedback_blurry",
@@ -3955,7 +3969,11 @@
           "issue_date": "proofOfAddress.upload.instructions.issue_date",
           "issue_date_address_card": "proofOfAddress.upload.instructions.address_card_issue_date",
           "label": "proofOfAddress.upload.instructions.label",
-          "logo": "proofOfAddress.upload.instructions.logo"
+          "label_v5c_back": "proofOfAddress.upload.instructions.label_v5c_back",
+          "logo": "proofOfAddress.upload.instructions.logo",
+          "make_and_model_v5c": "proofOfAddress.upload.instructions.make_and_model",
+          "registration_number_v5c": "proofOfAddress.upload.instructions.registration_number",
+          "vin_v5c": "proofOfAddress.upload.instructions.vin"
         },
         "subtitle_address_card": "proofOfAddress.upload.subtitle_address_card",
         "subtitle_dynamic_empty_grace_period": "proofOfAddress.upload.subtitle_empty_grace_period",
@@ -3976,13 +3994,15 @@
         "title_mortgage_statement": "proofOfAddress.upload.title_mortgage_statement_back",
         "title_pension_property_statement_letter": "proofOfAddress.upload.title_pension_property_statement_letter_back",
         "title_tax_letter": "proofOfAddress.upload.title_council_tax_front",
-        "title_v5c": "proofOfAddress.guide.title_v5c"
+        "title_v5c": "proofOfAddress.guide.title_v5c",
+        "title_v5c_back": "proofOfAddress.upload.title_v5c_back"
       },
       "poa_welcome_text": "welcome.list_item.poa",
       "present_digital_identity_wallet": {
         "button": {
           "digital_wallet": "presentDigitalIdentityWallet.button.digital_wallet",
-          "document_capture": "presentDigitalIdentityWallet.button.document_capture"
+          "document_capture": "presentDigitalIdentityWallet.button.document_capture",
+          "open_wallet": "presentDigitalIdentityWallet.button.open_wallet"
         },
         "digital_wallet": {
           "subtitle": "presentDigitalIdentityWallet.digital_wallet.subtitle",
@@ -4018,7 +4038,20 @@
         },
         "issuing_country": {
           "label": "presentDigitalIdentityWallet.issuing_country.label",
-          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder"
+          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder",
+          "subtitle": "presentDigitalIdentityWallet.issuing_country.subtitle",
+          "title": "presentDigitalIdentityWallet.issuing_country.title"
+        },
+        "verify_wallet": {
+          "privacy_banner": "presentDigitalIdentityWallet.verify_wallet.privacy_banner",
+          "requested_date_of_birth": "presentDigitalIdentityWallet.verify_wallet.requested_date_of_birth",
+          "requested_first_name": "presentDigitalIdentityWallet.verify_wallet.requested_first_name",
+          "requested_last_name": "presentDigitalIdentityWallet.verify_wallet.requested_last_name",
+          "title": "presentDigitalIdentityWallet.verify_wallet.title"
+        },
+        "wallet_selection": {
+          "generic_wallet": "presentDigitalIdentityWallet.wallet_selection.generic_wallet",
+          "label": "presentDigitalIdentityWallet.wallet_selection.label"
         }
       },
       "profile_data": {
@@ -4722,6 +4755,11 @@
         "too_fast_button_primary": "Réessayer",
         "too_fast_title": "Vous avez tourné la tête trop vite"
       },
+      "camera_not_responding": {
+        "body": "Fermez les autres applications susceptibles d'utiliser l'appareil photo avant de redémarrer",
+        "button_primary": "Redémarrer la capture",
+        "title": "L'appareil photo ne répond pas"
+      },
       "frame_accessibility": "Vue de la caméra selfie",
       "head_movement_complete_randomness_accessibility": "Rotation terminée",
       "instructions": {
@@ -4979,7 +5017,8 @@
   "presentDigitalIdentityWallet": {
     "button": {
       "digital_wallet": "Ouvrir le portefeuille numérique",
-      "document_capture": "Je n’ai pas d’identifiant électronique"
+      "document_capture": "Je n’ai pas d’identifiant électronique",
+      "open_wallet": "Open %s"
     },
     "digital_wallet": {
       "subtitle": "Terminez votre vérification dans votre application de portefeuille d’identité pour continuer",
@@ -5015,7 +5054,20 @@
     },
     "issuing_country": {
       "label": "Pays émetteur",
-      "placeholder": "Sélectionner le pays d'émission"
+      "placeholder": "Sélectionner le pays d'émission",
+      "subtitle": "Sélectionnez le pays émetteur pour voir quelles méthodes nous acceptons",
+      "title": "Vérifier votre identité"
+    },
+    "verify_wallet": {
+      "privacy_banner": "Only the information requested for this verification is shared. The rest of your digital identity wallet data stays private.",
+      "requested_date_of_birth": "Date of birth",
+      "requested_first_name": "First name",
+      "requested_last_name": "Last name",
+      "title": "Verify with %s"
+    },
+    "wallet_selection": {
+      "generic_wallet": "your digital wallet",
+      "label": "Select a wallet"
     }
   },
   "profileData": {
@@ -5459,7 +5511,11 @@
         "full_name": "Nom complet",
         "issue_date": "Date d'émission ou période de relevé",
         "label": "Capturez l'ensemble du document et assurez-vous qu'il apparaît clairement :",
-        "logo": "Logo"
+        "label_v5c_back": "Voici la page de votre V5C qui indique :",
+        "logo": "Logo",
+        "make_and_model": "Marque et modèle",
+        "registration_number": "Numéro d'immatriculation",
+        "vin": "Numéro d'identification du véhicule (VIN)"
       },
       "link": "Télécharger une photo",
       "primary_btn": "Continuez sur le téléphone",
@@ -5500,6 +5556,7 @@
       "title_pension_property_statement_letter_front": "Soumettre déclaration ou lettre",
       "title_utility_bill_back": "Soumettre la facture",
       "title_utility_bill_front": "Soumettre la facture",
+      "title_v5c_back": "Envoyez maintenant la page des caractéristiques du véhicule",
       "title_v5c_front": "Soumettre le carnet de bord du véhicule (V5C)",
       "upload_photo": "Téléverser un fichier"
     }

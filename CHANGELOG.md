@@ -7,6 +7,25 @@ and the SDK adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 When any of the string translations change, it will result in a MINOR version change. As a result, you are responsible for ensuring the correct layout if you are using custom translations (see [language localization](https://documentation.onfido.com/sdk/web/#custom-translations-and-text)).
 
+## [14.91.0] - 2026-12-02
+
+### Changed
+
+- Show which V5C page to upload (the vehicle details page with the VIN) when Proof of Address asks for a second V5C side
+
+### Fixed
+
+- Fix the bridge failing with \"no mapping exists\" for Studio tasks without a backwards-compatibility mapping, such as Request Compliance Consent and NIDAS face biometrics, by running the hosted module from the task configuration
+- Fix selfie camera preview being missing or shown too small on iOS when the SDK runs inside an iframe in SFSafariViewController
+- Fix bottom sheet display issues on iOS Safari where content appeared invisible on open
+- Fix unwanted grey bar appearing at the bottom of bottom sheets with long content on Chrome
+- Fix missing navigation divider when scrolling content behind the bottom sheet header
+- Improve bottom sheet dismissal behavior for screen reader users by no longer refocusing the content region after closing
+- Hide branded footer in bottom sheets by default to maximize usable space
+- Fix country and nationality dropdowns to wrap selected values when text size is increased, ensuring full visibility at all zoom levels
+- Fix address and personal information dropdowns (such as State selection) to fully display selected values at larger text sizes
+- Fix the \"Read more\" link on the Request Compliance Consent screen to open correctly in a new view that can be closed to return to the consent screen
+
 ## [14.90.0] - 2026-11-11
 
 ### Changed

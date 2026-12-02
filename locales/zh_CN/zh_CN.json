@@ -121,7 +121,7 @@
         "CXR": "圣诞岛",
         "CYM": "开曼群岛",
         "CYP": "塞浦路斯",
-        "CZE": "捷克共和国",
+        "CZE": "捷克",
         "DEU": "德国",
         "DJI": "吉布提",
         "DMA": "多米尼克",
@@ -179,7 +179,7 @@
         "KHM": "柬埔寨",
         "KIR": "基里巴斯",
         "KNA": "圣基茨和尼维斯",
-        "KOR": "韩国（大韩民国）",
+        "KOR": "韩国",
         "KWT": "科威特",
         "LAO": "老挝人民民主共和国",
         "LBN": "黎巴嫩",
@@ -232,13 +232,13 @@
         "PNG": "巴布亚新几内亚",
         "POL": "波兰",
         "PRI": "波多黎各",
-        "PRK": "朝鲜民主主义人民共和国",
+        "PRK": "朝鲜（民主主义人民共和国）",
         "PRT": "葡萄牙",
         "PRY": "巴拉圭",
-        "PSE": "巴勒斯坦国",
+        "PSE": "巴勒斯坦",
         "PYF": "法属波利尼西亚",
         "QAT": "卡塔尔",
-        "RKS": "科索沃共和国",
+        "RKS": "科索沃",
         "ROU": "罗马尼亚",
         "RUS": "俄罗斯联邦",
         "RWA": "卢旺达",
@@ -262,7 +262,7 @@
         "SWZ": "斯威士兰",
         "SXM": "荷属圣马丁",
         "SYC": "塞舌尔",
-        "SYR": "阿拉伯叙利亚共和国",
+        "SYR": "叙利亚",
         "TCA": "特克斯和凯科斯群岛",
         "TCD": "乍得",
         "TGO": "多哥",
@@ -275,7 +275,7 @@
         "TUN": "突尼斯",
         "TUR": "土耳其",
         "TUV": "图瓦卢",
-        "TWN": "中国台湾省",
+        "TWN": "台湾",
         "TZA": "坦桑尼亚联合共和国",
         "UGA": "乌干达",
         "UKR": "乌克兰",
@@ -895,6 +895,7 @@
       "scan_qr_code": "扫描二维码",
       "send_link_via_sms": "通过短信发送链接",
       "send_sms": "发送短信",
+      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
       "try_again": "重试"
     },
     "verification": {
@@ -1788,6 +1789,11 @@
         "too_fast_button_primary": "重试",
         "too_fast_title": "您转头的速度太快了"
       },
+      "camera_not_responding": {
+        "body": "重启前请关闭其他可能使用摄像头的应用",
+        "button_primary": "重新开始采集",
+        "title": "摄像头无响应"
+      },
       "frame_accessibility": "在自拍相机上查看",
       "head_movement_complete_randomness_accessibility": "转身完成",
       "instructions": {
@@ -2195,6 +2201,7 @@
           "scan_qr_code": "crossdevice.redesigned_link_screen.scan_qr_code",
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
+          "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2979,6 +2986,13 @@
         "helper_final_attempt": "nfc.pin_entry.optional_helper_final_attempt"
       },
       "face_biometrics": {
+        "alert": {
+          "camera_not_responding": {
+            "body": "faceMotion.face_capture.camera_not_responding.body",
+            "button": "faceMotion.face_capture.camera_not_responding.button_primary",
+            "title": "faceMotion.face_capture.camera_not_responding.title"
+          }
+        },
         "capture": {
           "feedback": {
             "blur_high": "faceMotion.image_quality.feedback_blurry",
@@ -3955,7 +3969,11 @@
           "issue_date": "proofOfAddress.upload.instructions.issue_date",
           "issue_date_address_card": "proofOfAddress.upload.instructions.address_card_issue_date",
           "label": "proofOfAddress.upload.instructions.label",
-          "logo": "proofOfAddress.upload.instructions.logo"
+          "label_v5c_back": "proofOfAddress.upload.instructions.label_v5c_back",
+          "logo": "proofOfAddress.upload.instructions.logo",
+          "make_and_model_v5c": "proofOfAddress.upload.instructions.make_and_model",
+          "registration_number_v5c": "proofOfAddress.upload.instructions.registration_number",
+          "vin_v5c": "proofOfAddress.upload.instructions.vin"
         },
         "subtitle_address_card": "proofOfAddress.upload.subtitle_address_card",
         "subtitle_dynamic_empty_grace_period": "proofOfAddress.upload.subtitle_empty_grace_period",
@@ -3976,13 +3994,15 @@
         "title_mortgage_statement": "proofOfAddress.upload.title_mortgage_statement_back",
         "title_pension_property_statement_letter": "proofOfAddress.upload.title_pension_property_statement_letter_back",
         "title_tax_letter": "proofOfAddress.upload.title_council_tax_front",
-        "title_v5c": "proofOfAddress.guide.title_v5c"
+        "title_v5c": "proofOfAddress.guide.title_v5c",
+        "title_v5c_back": "proofOfAddress.upload.title_v5c_back"
       },
       "poa_welcome_text": "welcome.list_item.poa",
       "present_digital_identity_wallet": {
         "button": {
           "digital_wallet": "presentDigitalIdentityWallet.button.digital_wallet",
-          "document_capture": "presentDigitalIdentityWallet.button.document_capture"
+          "document_capture": "presentDigitalIdentityWallet.button.document_capture",
+          "open_wallet": "presentDigitalIdentityWallet.button.open_wallet"
         },
         "digital_wallet": {
           "subtitle": "presentDigitalIdentityWallet.digital_wallet.subtitle",
@@ -4018,7 +4038,20 @@
         },
         "issuing_country": {
           "label": "presentDigitalIdentityWallet.issuing_country.label",
-          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder"
+          "placeholder": "presentDigitalIdentityWallet.issuing_country.placeholder",
+          "subtitle": "presentDigitalIdentityWallet.issuing_country.subtitle",
+          "title": "presentDigitalIdentityWallet.issuing_country.title"
+        },
+        "verify_wallet": {
+          "privacy_banner": "presentDigitalIdentityWallet.verify_wallet.privacy_banner",
+          "requested_date_of_birth": "presentDigitalIdentityWallet.verify_wallet.requested_date_of_birth",
+          "requested_first_name": "presentDigitalIdentityWallet.verify_wallet.requested_first_name",
+          "requested_last_name": "presentDigitalIdentityWallet.verify_wallet.requested_last_name",
+          "title": "presentDigitalIdentityWallet.verify_wallet.title"
+        },
+        "wallet_selection": {
+          "generic_wallet": "presentDigitalIdentityWallet.wallet_selection.generic_wallet",
+          "label": "presentDigitalIdentityWallet.wallet_selection.label"
         }
       },
       "profile_data": {
@@ -4722,6 +4755,11 @@
         "too_fast_button_primary": "重试",
         "too_fast_title": "您转头的速度太快了"
       },
+      "camera_not_responding": {
+        "body": "重启前请关闭其他可能使用摄像头的应用",
+        "button_primary": "重新开始采集",
+        "title": "摄像头无响应"
+      },
       "frame_accessibility": "在自拍相机上查看",
       "head_movement_complete_randomness_accessibility": "转身完成",
       "instructions": {
@@ -4979,7 +5017,8 @@
   "presentDigitalIdentityWallet": {
     "button": {
       "digital_wallet": "打开数字钱包",
-      "document_capture": "我没有电子身份证"
+      "document_capture": "我没有电子身份证",
+      "open_wallet": "Open %s"
     },
     "digital_wallet": {
       "subtitle": "请在您的身份钱包应用中完成验证以继续",
@@ -5015,7 +5054,20 @@
     },
     "issuing_country": {
       "label": "签发国家/地区",
-      "placeholder": "选择签发国家/地区"
+      "placeholder": "选择签发国家/地区",
+      "subtitle": "选择发行国家以查看我们接受哪些方法",
+      "title": "验证您的身份"
+    },
+    "verify_wallet": {
+      "privacy_banner": "Only the information requested for this verification is shared. The rest of your digital identity wallet data stays private.",
+      "requested_date_of_birth": "Date of birth",
+      "requested_first_name": "First name",
+      "requested_last_name": "Last name",
+      "title": "Verify with %s"
+    },
+    "wallet_selection": {
+      "generic_wallet": "your digital wallet",
+      "label": "Select a wallet"
     }
   },
   "profileData": {
@@ -5459,7 +5511,11 @@
         "full_name": "全名",
         "issue_date": "签发日期或总计期间",
         "label": "捕捉整个证明文件，使其清晰显示以下细节：",
-        "logo": "徽标"
+        "label_v5c_back": "这是您的 V5C 中显示以下信息的页面：",
+        "logo": "徽标",
+        "make_and_model": "品牌和型号",
+        "registration_number": "车牌号码",
+        "vin": "车辆识别代号（VIN）"
       },
       "link": "上传照片",
       "primary_btn": "在手机上继续",
@@ -5500,6 +5556,7 @@
       "title_pension_property_statement_letter_front": "提交声明或信件",
       "title_utility_bill_back": "提交账单",
       "title_utility_bill_front": "提交账单",
+      "title_v5c_back": "现在请提交车辆详情页",
       "title_v5c_front": "提交车辆登记证书 (V5C)",
       "upload_photo": "上传文件"
     }
