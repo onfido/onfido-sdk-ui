@@ -343,6 +343,7 @@
       "back": "volver",
       "cancel": "Cancelar",
       "exit": "Salir",
+      "exit_sdk_dialog_button": "Salir",
       "exit_subtitle": "Es posible que necesites reiniciar el proceso de verificación si regresas.",
       "exit_title": "¿Estás seguro de que quieres salir?",
       "external_link_confirmation": {
@@ -895,7 +896,8 @@
       "scan_qr_code": "Escanear código QR",
       "send_link_via_sms": "Enviar enlace por SMS",
       "send_sms": "Enviar SMS",
-      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
+      "sms_restricted_country": "SMS links aren’t available for phone numbers from this country due to local restrictions. Use a number from another country, or choose <link>Other options</link> below to continue.",
+      "sms_restricted_country_alternative_method": "SMS links aren’t available for phone numbers from this country due to local restrictions. Use a number from another country, or <strong>choose an alternative method</strong> below to continue.",
       "try_again": "Vuelve a intentarlo"
     },
     "verification": {
@@ -1162,6 +1164,11 @@
       "zoom": "Ampliar imagen"
     },
     "scan": {
+      "barcode_error": {
+        "button_secondary": "Enviar de todos modos",
+        "subtitle": "Asegúrate de que el código de barras se vea con claridad",
+        "title": "No podemos leer el código de barras"
+      },
       "button_help": "¿Necesitas ayuda?",
       "button_help_accessibility": "El botón de ayuda ahora está resaltado. Tócalo si necesitas asistencia.",
       "button_manual": "Iniciar escaneo",
@@ -2125,7 +2132,8 @@
           "country_not_found": "sample.selection.country_select_country_not_found"
         },
         "list_header": {
-          "suggested": "document.country_select.list_headers.suggested",
+          "all": "presentDigitalIdentityWallet.country_select.list_headers.all",
+          "suggested": "presentDigitalIdentityWallet.country_select.list_headers.suggested",
           "supported": "document.country_select.list_headers.supported"
         },
         "poa_alert": {
@@ -2137,17 +2145,17 @@
           "input_placeholder": "proofOfAddress.country.placeholder",
           "label": "sample.selection.country_select_label"
         },
-        "search_results": "document.country_select.search_results",
+        "search_results": "presentDigitalIdentityWallet.country_select.search_results",
         "title": "sample.selection.country_select_placeholder"
       },
       "country_selection": {
         "clear_selection": "common.country_selection.clear_selection",
         "country_selected_accessibility": "document.country_select.country_selected_accessibility",
         "no_country_selected_accessibility": "document.country_select.country_not_selected_accessibility",
-        "results_multiple_accessibility": "document.country_select.search_results_multiple_accessibility",
-        "results_single_accessibility": "document.country_select.search_results_single_accessibility",
+        "results_multiple_accessibility": "presentDigitalIdentityWallet.country_select.search_results_multiple_accessibility",
+        "results_single_accessibility": "presentDigitalIdentityWallet.country_select.search_results_single_accessibility",
         "search": {
-          "clear_search_accessibility": "document.country_select.search.clear_search_accessibility"
+          "clear_search_accessibility": "presentDigitalIdentityWallet.country_select.clear_search_accessibility"
         }
       },
       "cross_device": {
@@ -2202,6 +2210,7 @@
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
           "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
+          "sms_restricted_country_alternative_method": "crossdevice.redesigned_link_screen.sms_restricted_country_alternative_method",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2497,6 +2506,11 @@
         "title": "document.intro_address_page.title"
       },
       "doc_scan": {
+        "barcode_error": {
+          "button_secondary": "document.scan.barcode_error.button_secondary",
+          "subtitle": "document.scan.barcode_error.subtitle",
+          "title": "document.scan.barcode_error.title"
+        },
         "button_help": "document.scan.button_help",
         "button_help_accessibility": "document.scan.button_help_accessibility",
         "button_manual": "document.scan.button_manual",
@@ -3358,6 +3372,7 @@
             "title": "common.error.workflow_input_error.title"
           }
         },
+        "exit_sdk_dialog_button": "common.generic.exit_sdk_dialog_button",
         "external_link_confirmation": {
           "body": "common.generic.external_link_confirmation.body",
           "cancel_action": "common.generic.external_link_confirmation.cancel",
@@ -4014,6 +4029,7 @@
             "title": "presentDigitalIdentityWallet.error.attribute_missing.title"
           },
           "button_another_method": "presentDigitalIdentityWallet.error.button_another_method",
+          "button_continue": "presentDigitalIdentityWallet.error.button_continue",
           "button_try_again": "presentDigitalIdentityWallet.error.button_try_again",
           "standard": {
             "subtitle": "presentDigitalIdentityWallet.error.standard.subtitle",
@@ -4021,6 +4037,7 @@
           },
           "verification_failed": {
             "subtitle": "presentDigitalIdentityWallet.error.verification_failed.subtitle",
+            "subtitle_continue": "presentDigitalIdentityWallet.error.verification_failed.subtitle_continue",
             "title": "presentDigitalIdentityWallet.error.verification_failed.title"
           },
           "wallet_closed": {
@@ -5020,6 +5037,18 @@
       "document_capture": "No tengo una identificación electrónica",
       "open_wallet": "Open %s"
     },
+    "country_select": {
+      "clear_search_accessibility": "Borrar búsqueda de país",
+      "country_not_found": "País no encontrado",
+      "list_headers": {
+        "all": "Todos los países",
+        "suggested": "País sugerido"
+      },
+      "search_label": "Buscar por país",
+      "search_results": "Resultados",
+      "search_results_multiple_accessibility": "Países encontrados",
+      "search_results_single_accessibility": "País encontrado"
+    },
     "digital_wallet": {
       "subtitle": "Completa la verificación en la aplicación de tu billetera de identidad para continuar",
       "title": "Verificación en curso"
@@ -5030,6 +5059,7 @@
         "title": "No se compartieron algunos atributos"
       },
       "button_another_method": "Elegir otro método",
+      "button_continue": "Continue",
       "button_try_again": "Inténtalo de nuevo",
       "standard": {
         "subtitle": "Hubo un problema con tu verificación. Inténtalo de nuevo.",
@@ -5037,6 +5067,7 @@
       },
       "verification_failed": {
         "subtitle": "No se pudieron confirmar tus atributos. Prueba con otro método.",
+        "subtitle_continue": "Your attributes couldn't be confirmed.",
         "title": "No pudimos verificar tu identidad"
       },
       "wallet_closed": {

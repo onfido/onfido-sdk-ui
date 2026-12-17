@@ -7,6 +7,32 @@ and the SDK adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 When any of the string translations change, it will result in a MINOR version change. As a result, you are responsible for ensuring the correct layout if you are using custom translations (see [language localization](https://documentation.onfido.com/sdk/web/#custom-translations-and-text)).
 
+## [14.92.0] - 2026-12-17
+
+### Added
+
+- Support the Studio 'Prevent poor quality capture' option in Motion, including passive Motion. When it's on, Motion doesn't start or cancels a recording while the image is too dark, too bright, too blurry or has too little contrast, and asks the user to record again when the recorded video has too few frames or too low a frame rate
+
+### Changed
+
+- Improve document and proof of address capture to open the correct camera immediately on Android devices, reducing wait time and avoiding visible front camera activation.
+- Templates now always reserve space for the scrollbar so scrollable screens are easier to recognise, and the drop shadow above the button dock is denser and darker for better contrast.
+- Block SMS link delivery for phone numbers from countries that restrict URLs in messages, and guide users to alternative link methods (QR code or copy link)
+
+### Fixed
+
+- Document capture: the green success bubble now appears directly as a circle instead of starting as a wide ellipse
+- Fix the camera preview staying black behind a play button in Android WebViews and in-app browsers: the preview video is now muted, so it can start without a tap
+- Improve screen reader navigation by identifying the main content and navigation areas with their landmark roles.
+- Fix country selector losing its focus border and focus ring when a value is selected and the default (v2) theme is used
+- Fixed non-interactive informational banners receiving keyboard focus
+- Improved accessibility of lists with a title, such as the 'Double-check' list on the cross-device mobile intro screen. Screen readers now announce the visible title as the name of the list.
+- Improved screen reader output on banners: removed the redundant "tooltip" role, informational banners are now announced politely, the icon is no longer announced as an image, and the banner type is read together with the banner text.
+- Fix accessibility issue where the scrollable main content area could not be reached with the keyboard, so keyboard users can now scroll long screens.
+- Fix selfie, video, document and other modules ending in a generic error or an endless retry when the Studio workflow was abandoned (for example after a timeout). The abandoned workflow error is now shown and reported through onError.
+- Fixed an invalid accessibility reference on the SMS success screen.
+- Fix phones in Desktop site mode incorrectly showing a QR code for cross-device flow instead of allowing verification directly on the device.
+
 ## [14.91.0] - 2026-12-02
 
 ### Changed

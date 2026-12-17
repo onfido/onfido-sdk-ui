@@ -1690,6 +1690,8 @@ The `event` parameter being passed in the callback contains the following inform
 | MOTION_FACIAL_UPLOAD                 |
 | MOTION_FACIAL_UPLOAD_COMPLETED       |
 | MOTION_FACIAL_CONNECTION_ERROR       |
+| MOTION_FACIAL_CAMERA_PAUSED          |
+| MOTION_FACIAL_CAMERA_RESUMED         |
 | UPLOAD                               |
 
 #### Version

@@ -343,6 +343,7 @@
       "back": "뒤로",
       "cancel": "취소",
       "exit": "나가기",
+      "exit_sdk_dialog_button": "나가기",
       "exit_subtitle": "돌아오시면 인증 과정을 다시 시작해야 할 수도 있습니다.",
       "exit_title": "정말로 종료하시겠습니까?",
       "external_link_confirmation": {
@@ -895,7 +896,8 @@
       "scan_qr_code": "QR 코드 스캔",
       "send_link_via_sms": "SMS로 링크 보내기",
       "send_sms": "SMS 보내기",
-      "sms_restricted_country": "SMS links aren't available for phone numbers from this country due to local restrictions. Use a number from another country, or <link>choose an alternative method</link>.",
+      "sms_restricted_country": "SMS links aren’t available for phone numbers from this country due to local restrictions. Use a number from another country, or choose <link>Other options</link> below to continue.",
+      "sms_restricted_country_alternative_method": "SMS links aren’t available for phone numbers from this country due to local restrictions. Use a number from another country, or <strong>choose an alternative method</strong> below to continue.",
       "try_again": "다시 시도하기"
     },
     "verification": {
@@ -1162,6 +1164,11 @@
       "zoom": "이미지 확대"
     },
     "scan": {
+      "barcode_error": {
+        "button_secondary": "그래도 제출",
+        "subtitle": "바코드가 선명하게 보이는지 확인하세요",
+        "title": "바코드를 읽을 수 없습니다"
+      },
       "button_help": "도움이 필요하신가요?",
       "button_help_accessibility": "도움 필요 버튼이 강조 표시되었습니다. 도움이 필요하시면 탭하세요.",
       "button_manual": "스캔 시작",
@@ -2125,7 +2132,8 @@
           "country_not_found": "sample.selection.country_select_country_not_found"
         },
         "list_header": {
-          "suggested": "document.country_select.list_headers.suggested",
+          "all": "presentDigitalIdentityWallet.country_select.list_headers.all",
+          "suggested": "presentDigitalIdentityWallet.country_select.list_headers.suggested",
           "supported": "document.country_select.list_headers.supported"
         },
         "poa_alert": {
@@ -2137,17 +2145,17 @@
           "input_placeholder": "proofOfAddress.country.placeholder",
           "label": "sample.selection.country_select_label"
         },
-        "search_results": "document.country_select.search_results",
+        "search_results": "presentDigitalIdentityWallet.country_select.search_results",
         "title": "sample.selection.country_select_placeholder"
       },
       "country_selection": {
         "clear_selection": "common.country_selection.clear_selection",
         "country_selected_accessibility": "document.country_select.country_selected_accessibility",
         "no_country_selected_accessibility": "document.country_select.country_not_selected_accessibility",
-        "results_multiple_accessibility": "document.country_select.search_results_multiple_accessibility",
-        "results_single_accessibility": "document.country_select.search_results_single_accessibility",
+        "results_multiple_accessibility": "presentDigitalIdentityWallet.country_select.search_results_multiple_accessibility",
+        "results_single_accessibility": "presentDigitalIdentityWallet.country_select.search_results_single_accessibility",
         "search": {
-          "clear_search_accessibility": "document.country_select.search.clear_search_accessibility"
+          "clear_search_accessibility": "presentDigitalIdentityWallet.country_select.clear_search_accessibility"
         }
       },
       "cross_device": {
@@ -2202,6 +2210,7 @@
           "send_link_via_sms": "crossdevice.redesigned_link_screen.send_link_via_sms",
           "send_sms": "crossdevice.redesigned_link_screen.send_sms",
           "sms_restricted_country": "crossdevice.redesigned_link_screen.sms_restricted_country",
+          "sms_restricted_country_alternative_method": "crossdevice.redesigned_link_screen.sms_restricted_country_alternative_method",
           "try_again": "crossdevice.redesigned_link_screen.try_again"
         }
       },
@@ -2497,6 +2506,11 @@
         "title": "document.intro_address_page.title"
       },
       "doc_scan": {
+        "barcode_error": {
+          "button_secondary": "document.scan.barcode_error.button_secondary",
+          "subtitle": "document.scan.barcode_error.subtitle",
+          "title": "document.scan.barcode_error.title"
+        },
         "button_help": "document.scan.button_help",
         "button_help_accessibility": "document.scan.button_help_accessibility",
         "button_manual": "document.scan.button_manual",
@@ -3358,6 +3372,7 @@
             "title": "common.error.workflow_input_error.title"
           }
         },
+        "exit_sdk_dialog_button": "common.generic.exit_sdk_dialog_button",
         "external_link_confirmation": {
           "body": "common.generic.external_link_confirmation.body",
           "cancel_action": "common.generic.external_link_confirmation.cancel",
@@ -4014,6 +4029,7 @@
             "title": "presentDigitalIdentityWallet.error.attribute_missing.title"
           },
           "button_another_method": "presentDigitalIdentityWallet.error.button_another_method",
+          "button_continue": "presentDigitalIdentityWallet.error.button_continue",
           "button_try_again": "presentDigitalIdentityWallet.error.button_try_again",
           "standard": {
             "subtitle": "presentDigitalIdentityWallet.error.standard.subtitle",
@@ -4021,6 +4037,7 @@
           },
           "verification_failed": {
             "subtitle": "presentDigitalIdentityWallet.error.verification_failed.subtitle",
+            "subtitle_continue": "presentDigitalIdentityWallet.error.verification_failed.subtitle_continue",
             "title": "presentDigitalIdentityWallet.error.verification_failed.title"
           },
           "wallet_closed": {
@@ -5020,6 +5037,18 @@
       "document_capture": "eID가 없습니다",
       "open_wallet": "Open %s"
     },
+    "country_select": {
+      "clear_search_accessibility": "국가 검색 지우기",
+      "country_not_found": "국가를 찾을 수 없습니다",
+      "list_headers": {
+        "all": "모든 국가",
+        "suggested": "추천 국가"
+      },
+      "search_label": "국가 검색",
+      "search_results": "결과",
+      "search_results_multiple_accessibility": "발견된 국가",
+      "search_results_single_accessibility": "국가가 검색됨"
+    },
     "digital_wallet": {
       "subtitle": "계속하려면 신원 지갑 앱에서 인증을 완료하세요",
       "title": "인증 진행 중"
@@ -5030,6 +5059,7 @@
         "title": "일부 속성이 공유되지 않았습니다"
       },
       "button_another_method": "다른 방법 선택",
+      "button_continue": "Continue",
       "button_try_again": "다시 시도하기",
       "standard": {
         "subtitle": "인증에 문제가 발생했습니다. 다시 시도해 주세요.",
@@ -5037,6 +5067,7 @@
       },
       "verification_failed": {
         "subtitle": "속성을 확인할 수 없습니다. 다른 방법을 시도해 주세요.",
+        "subtitle_continue": "Your attributes couldn't be confirmed.",
         "title": "신원을 확인할 수 없습니다"
       },
       "wallet_closed": {
